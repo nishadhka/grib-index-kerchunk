@@ -1,0 +1,38 @@
+{
+ "checked_at": "2026-11-03T12:16:10",
+ "bucket": {
+  "name": "ecmwf-open-data",
+  "location": "US",
+  "storageClass": "STANDARD",
+  "timeCreated": "2023-05-03T03:01:34.124Z",
+  "updated": "2026-08-14T08:41:48.557Z",
+  "locationType": "multi-region"
+ },
+ "range": [
+  "2024-03-01",
+  "2026-11-02"
+ ],
+ "run": "00",
+ "dates": 977,
+ "dates_with_no_objects": [],
+ "typical_grib2_per_date": 87,
+ "median_grib2_bytes_per_date": 545782084153,
+ "odd_dates": [
+  [
+   "20250212",
+   85,
+   85,
+   527616285070
+  ]
+ ],
+ "aws_compared_dates": 68,
+ "aws_mismatch_dates": [
+  [
+   "20250212",
+   4,
+   0,
+   0
+  ]
+ ],
+ "total_grib2_bytes_TB": 485.6
+}

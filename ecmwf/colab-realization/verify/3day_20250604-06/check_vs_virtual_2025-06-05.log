@@ -1,0 +1,192 @@
+snapshot 3KR2110XEST0KNE9NQSG on staging
+dims: {'time': 3, 'step': 65, 'number': 51, 'latitude': 721, 'longitude': 1440}
+time: ['2025-06-04T00:00:00.000000000' '2025-06-05T00:00:00.000000000'
+ '2025-06-06T00:00:00.000000000'] | steps h: 0 -> 240 | members: 51
+attribution: Based on data and products of the European Centre for Medium-Range Weather Forecasts (ECMW
+checking 2025-06-05 (time index 1 of 3)
+
+coverage (member 0, 40x40 window, steps 24 h and last): finite fraction
+  cape     ['1.00', '1.00']
+  d200     ['1.00', '1.00']
+  d2m      ['1.00', '1.00']
+  d700     ['1.00', '1.00']
+  d850     ['1.00', '1.00']
+  gh500    ['1.00', '1.00']
+  lsm      ['1.00', '1.00']
+  msl      ['1.00', '1.00']
+  q500     ['1.00', '1.00']
+  q700     ['1.00', '1.00']
+  q850     ['1.00', '1.00']
+  q925     ['1.00', '1.00']
+  r700     ['1.00', '1.00']
+  r850     ['1.00', '1.00']
+  ro       ['1.00', '1.00']
+  skt      ['1.00', '1.00']
+  sp       ['1.00', '1.00']
+  ssr      ['1.00', '1.00']
+  t200     ['1.00', '1.00']
+  t2m      ['1.00', '1.00']
+  t300     ['1.00', '1.00']
+  t500     ['1.00', '1.00']
+  t700     ['1.00', '1.00']
+  t850     ['1.00', '1.00']
+  tcw      ['1.00', '1.00']
+  tcwv     ['1.00', '1.00']
+  tp       ['1.00', '1.00']
+  ttr      ['1.00', '1.00']
+  u10      ['1.00', '1.00']
+  u200     ['1.00', '1.00']
+  u500     ['1.00', '1.00']
+  u700     ['1.00', '1.00']
+  u850     ['1.00', '1.00']
+  u925     ['1.00', '1.00']
+  v10      ['1.00', '1.00']
+  v200     ['1.00', '1.00']
+  v500     ['1.00', '1.00']
+  v700     ['1.00', '1.00']
+  v850     ['1.00', '1.00']
+  v925     ['1.00', '1.00']
+  vo500    ['1.00', '1.00']
+  vo700    ['1.00', '1.00']
+  vo850    ['1.00', '1.00']
+  w500     ['1.00', '1.00']
+  w700     ['1.00', '1.00']
+  w850     ['1.00', '1.00']
+  w925     ['1.00', '1.00']
+
+40 random windows vs the source virtual store:
+  t300    step 19 member 25 window (49,148)  equal  (finite 1.00)
+  v10     step 12 member 23 window (596,118)  equal  (finite 1.00)
+  u850    step 27 member  2 window (88,888)  equal  (finite 1.00)
+  tp      step  8 member 15 window (92,1128)  equal  (finite 1.00)
+  ttr     step  7 member 36 window (126,457)  equal  (finite 1.00)
+  vo500   step  7 member 36 window (599,812)  equal  (finite 1.00)
+  d700    step 28 member  2 window (570,272)  equal  (finite 1.00)
+  t200    step 53 member  9 window (553,241)  equal  (finite 1.00)
+  v500    step 39 member 35 window (185,211)  equal  (finite 1.00)
+  v700    step 24 member 23 window (99,1121)  equal  (finite 1.00)
+  w850    step  8 member 36 window (61,1267)  equal  (finite 1.00)
+  r850    step 63 member 43 window (544,875)  equal  (finite 1.00)
+  t300    step 59 member 37 window (464,740)  equal  (finite 1.00)
+  t2m     step 31 member 50 window (184,499)  equal  (finite 1.00)
+  gh500   step 38 member 33 window (506,703)  equal  (finite 1.00)
+  w925    step 57 member 18 window (74,241)  equal  (finite 1.00)
+  u850    step 53 member 10 window (350,311)  equal  (finite 1.00)
+  u700    step 53 member  2 window (79,1142)  equal  (finite 1.00)
+  v500    step 40 member 21 window (358,1217)  equal  (finite 1.00)
+  u700    step 58 member  4 window (95,552)  equal  (finite 1.00)
+  u500    step  8 member  3 window (317,1183)  equal  (finite 1.00)
+  w500    step 57 member 18 window (395,710)  equal  (finite 1.00)
+  d200    step 59 member 22 window (172,1251)  equal  (finite 1.00)
+  msl     step 63 member  3 window (223,588)  equal  (finite 1.00)
+  q500    step 31 member 25 window (400,1016)  equal  (finite 1.00)
+Traceback (most recent call last):
+  File "/data/08-2023/working_notes_jupyter/ignore_nka_gitrepos/pam_team/grib-index-kerchunk/ecmwf/colab-realization/run/check_global.py", line 123, in <module>
+    main()
+    ~~~~^^
+  File "/data/08-2023/working_notes_jupyter/ignore_nka_gitrepos/pam_team/grib-index-kerchunk/ecmwf/colab-realization/run/check_global.py", line 92, in main
+    want = da.sel(time=np.datetime64(a.date), number=m, step=src.step.values[i]).isel(**w).values
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/xarray/core/dataarray.py", line 803, in values
+    return self.variable.values
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/xarray/core/variable.py", line 555, in values
+    return _as_array_or_item(self._data)
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/xarray/core/variable.py", line 335, in _as_array_or_item
+    data = np.asarray(data)
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/xarray/core/indexing.py", line 609, in __array__
+    return np.asarray(self.get_duck_array(), dtype=dtype, copy=copy)
+                      ~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/xarray/core/indexing.py", line 976, in get_duck_array
+    duck_array = self.array.get_duck_array()
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/xarray/core/indexing.py", line 930, in get_duck_array
+    return self.array.get_duck_array()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/xarray/core/indexing.py", line 770, in get_duck_array
+    array = self.array[self.key]
+            ~~~~~~~~~~^^^^^^^^^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/xarray/backends/zarr.py", line 316, in __getitem__
+    return indexing.explicit_indexing_adapter(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        key, array.shape, indexing.IndexingSupport.VECTORIZED, method
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/xarray/core/indexing.py", line 1162, in explicit_indexing_adapter
+    result = raw_indexing_method(raw_key.tuple)
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/xarray/backends/zarr.py", line 279, in _getitem
+    return self._array[key]
+           ~~~~~~~~~~~^^^^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/array.py", line 2578, in __getitem__
+    return self.get_orthogonal_selection(pure_selection, fields=fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/array.py", line 3055, in get_orthogonal_selection
+    return sync(
+        self.async_array._get_selection(
+            indexer=indexer, out=out, fields=fields, prototype=prototype
+        )
+    )
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/sync.py", line 158, in sync
+    raise return_result
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/sync.py", line 118, in _runner
+    return await coro
+           ^^^^^^^^^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/array.py", line 1414, in _get_selection
+    return await _get_selection(
+           ^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/array.py", line 5452, in _get_selection
+    results = await codec_pipeline.read(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+    )
+    ^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/codec_pipeline.py", line 601, in read
+    batch_results = await concurrent_map(
+                    ^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/common.py", line 110, in concurrent_map
+    return await asyncio.gather(*[asyncio.ensure_future(run(item)) for item in items])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/common.py", line 108, in run
+    return await func(*item)
+           ^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/codec_pipeline.py", line 392, in read_batch
+    chunk_bytes_batch = await concurrent_map(
+                        ^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/common.py", line 110, in concurrent_map
+    return await asyncio.gather(*[asyncio.ensure_future(run(item)) for item in items])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/core/common.py", line 108, in run
+    return await func(*item)
+           ^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/zarr/storage/_common.py", line 162, in get
+    return await self.store.get(self.path, prototype=prototype, byte_range=byte_range)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/icechunk/store.py", line 173, in get
+    result = await self._store.get(key, _byte_request_to_tuple(byte_range))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+icechunk.IcechunkError:   x error fetching virtual reference
+  | 
+  | context:
+  |    0: icechunk::store::get
+  |            with key="49r1/00z/gh/c/1/28/21/7/0/0" byte_range=From(0)
+  |              at icechunk/src/store.rs:183
+  | 
+  |-> error fetching virtual reference
+  |-> Generic GCS error: Error performing GET https://storage.googleapis.com/ecmwf%2Dopen%2Ddata/20250605%2F00z%2Fifs%2F0p25%2Fenfo%2F20250605000000%2D63h%2Denfo%2Def%2Egrib2 in 10.315995008s -
+  |   Server returned non-2xx status code: 500 Internal Server Error: <?xml version='1.0' encoding='UTF-8'?><Error><Code>InternalError</Code><Message>We encountered an internal error. Please try
+  |   again.</Message><Details>ALosWsFL331yO/nCS3BSgRQGW8dUub3U+PfdJnrHAc3EqIq4HHEDrBwJpaT+hjBOo7ehDXubVgjcIxKT9THg28VCOFB2W2ZrqczBTdZyQcb/y4spZ06rsGPwU37yHpcHK9+QVkGZy4VR</Details></Error>
+  |-> Error performing GET https://storage.googleapis.com/ecmwf%2Dopen%2Ddata/20250605%2F00z%2Fifs%2F0p25%2Fenfo%2F20250605000000%2D63h%2Denfo%2Def%2Egrib2 in 10.315995008s - Server returned non-2xx
+  |   status code: 500 Internal Server Error: <?xml version='1.0' encoding='UTF-8'?><Error><Code>InternalError</Code><Message>We encountered an internal error. Please try again.</
+  |   Message><Details>ALosWsFL331yO/nCS3BSgRQGW8dUub3U+PfdJnrHAc3EqIq4HHEDrBwJpaT+hjBOo7ehDXubVgjcIxKT9THg28VCOFB2W2ZrqczBTdZyQcb/y4spZ06rsGPwU37yHpcHK9+QVkGZy4VR</Details></Error>
+  `-> Server returned non-2xx status code: 500 Internal Server Error: <?xml version='1.0' encoding='UTF-8'?><Error><Code>InternalError</Code><Message>We encountered an internal error. Please try
+      again.</Message><Details>ALosWsFL331yO/nCS3BSgRQGW8dUub3U+PfdJnrHAc3EqIq4HHEDrBwJpaT+hjBOo7ehDXubVgjcIxKT9THg28VCOFB2W2ZrqczBTdZyQcb/y4spZ06rsGPwU37yHpcHK9+QVkGZy4VR</Details></Error>
+

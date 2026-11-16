@@ -1,0 +1,11 @@
+frisky channels 38, ours 47, common 38; only frisky: []
+only ours (9): ['d2m', 'ssr', 't200', 't300', 'tcw', 'ttr', 'w500', 'w850', 'w925']
+  coordinate latitude : identical (321 vs 321)
+  coordinate longitude: identical (261 vs 261)
+  coordinate number   : identical (51 vs 51)
+  coordinate step     : identical (65)
+
+(channel, step) pairs, all 51 members, exact equality (bit for bit, NaNs in the same places): 114/114
+  channels compared: 38 of 38 | channels with any difference: none
+
+RESULT: PASS: our global store, cut to the box, equals the frisky-built store

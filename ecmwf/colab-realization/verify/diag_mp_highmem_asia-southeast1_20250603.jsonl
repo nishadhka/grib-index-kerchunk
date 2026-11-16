@@ -1,0 +1,5 @@
+{"config": "1x48", "procs": 1, "threads": 48, "msgs": 816, "wall_s": 23.1, "msg_per_s": 35.4, "per_proc_msg_per_s": [35.4], "machine_busy_pct": 21}
+{"config": "2x32", "procs": 2, "threads": 32, "msgs": 1632, "wall_s": 31.3, "msg_per_s": 52.2, "per_proc_msg_per_s": [27.2, 26.1], "machine_busy_pct": 33}
+{"config": "4x32", "procs": 4, "threads": 32, "msgs": 3264, "wall_s": 31.5, "msg_per_s": 103.7, "per_proc_msg_per_s": [26.5, 26.2, 25.9, 25.9], "machine_busy_pct": 65}
+{"config": "4x48", "procs": 4, "threads": 48, "msgs": 3264, "wall_s": 27.9, "msg_per_s": 117.1, "per_proc_msg_per_s": [30.5, 29.9, 29.8, 29.3], "machine_busy_pct": 73}
+DONE

@@ -1,0 +1,4 @@
+{"exp": "A", "shape": "high-mem", "region": "europe-west4", "lscpu": "1 socket, 4 cores per socket, 2 threads per core", "cpu0_thread_siblings": "0,4", "zlib_1proc": 12, "zlib_2proc": 24, "zlib_8proc": 64, "scaling_8proc": 5.33}
+{"exp": "B", "method": "xarray", "threads": [1, 8, 16, 32, 48], "msg_per_s": [2.1, 15.1, 24.4, 29.9, 34.7], "cpu_ms_per_msg": [40.7, 38.5, 31.9, 37.3, 36.5], "machine_busy_pct": [4, 11, 13, 19, 22]}
+{"exp": "B", "method": "icechunk", "threads": [1, 8, 16, 32, 48], "msg_per_s": [2.1, 14.8, 28.4, 39.5, 40.7], "cpu_ms_per_msg": [32.9, 32.0, 31.5, 34.0, 35.7], "machine_busy_pct": [4, 10, 16, 23, 24]}
+{"note": "transcribed from the run's printed output; 5 high-mem runtimes were created concurrently (all READY, 1.30 units/h)"}

@@ -1,0 +1,18 @@
+{"exp": "A", "lscpu": ["CPU(s):                                  2", "Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz", "Thread(s) per core:                      2", "Core(s) per socket:                      1", "Socket(s):                               1"], "cpu0_thread_siblings": "0-1", "zlib_1proc": 8, "zlib_2proc": 14, "scaling_2proc": 1.75}
+{"exp": "B-check", "xarray==icechunk": true, "xarray==http": true}
+{"exp": "B", "method": "xarray", "threads": 1, "msgs": 408, "step_index": 11, "wall_s": 105.0, "msg_per_s": 3.9, "proc_cpu_ms_per_msg": 45.8, "machine_busy_pct": 21.0, "steal_pct": 0.0}
+{"exp": "B", "method": "xarray", "threads": 2, "msgs": 408, "step_index": 12, "wall_s": 47.2, "msg_per_s": 8.6, "proc_cpu_ms_per_msg": 41.4, "machine_busy_pct": 29.0, "steal_pct": 0.0}
+{"exp": "B", "method": "xarray", "threads": 4, "msgs": 408, "step_index": 13, "wall_s": 29.7, "msg_per_s": 13.7, "proc_cpu_ms_per_msg": 39.2, "machine_busy_pct": 43.0, "steal_pct": 0.0}
+{"exp": "B", "method": "xarray", "threads": 8, "msgs": 408, "step_index": 14, "wall_s": 17.8, "msg_per_s": 23.0, "proc_cpu_ms_per_msg": 41.1, "machine_busy_pct": 60.0, "steal_pct": 0.0}
+{"exp": "B", "method": "xarray", "threads": 16, "msgs": 408, "step_index": 15, "wall_s": 15.6, "msg_per_s": 26.2, "proc_cpu_ms_per_msg": 39.5, "machine_busy_pct": 67.0, "steal_pct": 0.0}
+{"exp": "B", "method": "icechunk", "threads": 1, "msgs": 408, "step_index": 16, "wall_s": 97.7, "msg_per_s": 4.2, "proc_cpu_ms_per_msg": 36.7, "machine_busy_pct": 21.0, "steal_pct": 0.0}
+{"exp": "B", "method": "icechunk", "threads": 2, "msgs": 408, "step_index": 17, "wall_s": 48.2, "msg_per_s": 8.5, "proc_cpu_ms_per_msg": 35.4, "machine_busy_pct": 29.0, "steal_pct": 0.0}
+{"exp": "B", "method": "icechunk", "threads": 4, "msgs": 408, "step_index": 18, "wall_s": 27.6, "msg_per_s": 14.8, "proc_cpu_ms_per_msg": 35.9, "machine_busy_pct": 40.0, "steal_pct": 0.0}
+{"exp": "B", "method": "icechunk", "threads": 8, "msgs": 408, "step_index": 19, "wall_s": 15.6, "msg_per_s": 26.1, "proc_cpu_ms_per_msg": 37.2, "machine_busy_pct": 63.0, "steal_pct": 0.0}
+{"exp": "B", "method": "icechunk", "threads": 16, "msgs": 408, "step_index": 20, "wall_s": 14.3, "msg_per_s": 28.6, "proc_cpu_ms_per_msg": 38.8, "machine_busy_pct": 72.0, "steal_pct": 0.0}
+{"exp": "B", "method": "http", "threads": 1, "msgs": 408, "step_index": 21, "wall_s": 90.0, "msg_per_s": 4.5, "proc_cpu_ms_per_msg": 33.6, "machine_busy_pct": 21.0, "steal_pct": 0.0}
+{"exp": "B", "method": "http", "threads": 2, "msgs": 408, "step_index": 22, "wall_s": 46.7, "msg_per_s": 8.7, "proc_cpu_ms_per_msg": 32.6, "machine_busy_pct": 27.0, "steal_pct": 0.0}
+{"exp": "B", "method": "http", "threads": 4, "msgs": 408, "step_index": 23, "wall_s": 24.7, "msg_per_s": 16.5, "proc_cpu_ms_per_msg": 32.6, "machine_busy_pct": 40.0, "steal_pct": 0.0}
+{"exp": "B", "method": "http", "threads": 8, "msgs": 408, "step_index": 24, "wall_s": 14.7, "msg_per_s": 27.8, "proc_cpu_ms_per_msg": 34.8, "machine_busy_pct": 67.0, "steal_pct": 0.0}
+{"exp": "B", "method": "http", "threads": 16, "msgs": 408, "step_index": 25, "wall_s": 14.6, "msg_per_s": 28.0, "proc_cpu_ms_per_msg": 37.7, "machine_busy_pct": 70.0, "steal_pct": 0.0}
+DONE

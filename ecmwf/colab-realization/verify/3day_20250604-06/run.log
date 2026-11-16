@@ -1,0 +1,212 @@
+[colab-day] preparing 5 runtimes (create, install, tunnel; up to 3 attempts each)
+  cr2: install failed (attempt 1): RuntimeError: Connection was lost.
+  cr4: install failed (attempt 1): RuntimeError: Connection was lost.
+[colab-day] healthy runtimes: 5 of 5  (1 2 3 4 5 )
+[colab-day] 20 worker processes started
+47 channels x 65 steps x 51 members x 3 date(s): 2025-06-04 .. 2025-06-06
+sink repo created
+schema committed Y1PW94N1Z4V3EM6YR2Y0
+4653 tasks (33 step blocks x 141 date-channels)
+/tmp/claude-1000/-data-08-2023-impact-weather-icpac-lab-gcolab-cc-gpu/b935b741-0972-4e67-8f20-1a358073b94e/scratchpad/realvenv/lib/python3.13/site-packages/distributed/client.py:1595: VersionMismatchWarning: Mismatched versions found
+
++---------+-----------------+-----------------+-----------------+
+| Package | Client          | Scheduler       | Workers         |
++---------+-----------------+-----------------+-----------------+
+| lz4     | None            | None            | 4.4.5           |
+| numpy   | 2.5.4           | 2.5.4           | 2.4.6           |
+| pandas  | 3.1.0           | 3.1.0           | 2.2.3           |
+| python  | 3.13.12.final.0 | 3.13.12.final.0 | 3.13.18.final.0 |
+| toolz   | 1.2.0           | 1.2.0           | 0.12.1          |
++---------+-----------------+-----------------+-----------------+
+  warnings.warn(version_module.VersionMismatchWarning(msg[0]["warning"]))
+workers: 20 processes, 80 threads
+  50/4653 tasks, 4947 msgs, 0.9 min, 91 msg/s, ETA 83.1 min
+  100/4653 tasks, 10047 msgs, 1.3 min, 125 msg/s, ETA 60.9 min
+  committed 2025-06-04 1 channel(s) tp in 6 s (3FBD2W8AVGQC5A0NPDJ0); 1/141
+  committed 2025-06-04 1 channel(s) tcwv in 10 s (994468FXTC33F9954M7G); 2/141
+  150/4653 tasks, 14994 msgs, 1.8 min, 140 msg/s, ETA 53.6 min
+  committed 2025-06-04 1 channel(s) ro in 10 s (WNT4SVCP9XFDY71DDFD0); 3/141
+  200/4653 tasks, 20043 msgs, 2.2 min, 150 msg/s, ETA 49.6 min
+  committed 2025-06-04 1 channel(s) sp in 11 s (3XYMXZ04HDRMPTG0ZM7G); 4/141
+  committed 2025-06-04 1 channel(s) msl in 10 s (QRHFEW6VE2KG7B11NNT0); 5/141
+  250/4653 tasks, 25092 msgs, 2.7 min, 156 msg/s, ETA 47.1 min
+  committed 2025-06-04 1 channel(s) t2m in 14 s (39TSTSTXQ9BQ395P3KGG); 6/141
+  committed 2025-06-04 1 channel(s) skt in 10 s (Z7VRB02PERFQZ7Y7ECX0); 7/141
+  300/4653 tasks, 30090 msgs, 3.1 min, 160 msg/s, ETA 45.4 min
+  350/4653 tasks, 35139 msgs, 3.6 min, 163 msg/s, ETA 44.0 min
+  committed 2025-06-04 1 channel(s) u10 in 11 s (C0R428BRAWPH7G7W79Q0); 8/141
+  committed 2025-06-04 1 channel(s) lsm in 12 s (D27XTRXNPCBGBQYPSAF0); 9/141
+  committed 2025-06-04 1 channel(s) v10 in 10 s (T0H2WPGRSAX7PNEPCKX0); 10/141
+  400/4653 tasks, 40137 msgs, 4.0 min, 165 msg/s, ETA 43.0 min
+  committed 2025-06-04 1 channel(s) u925 in 11 s (XAXG8D4NM2KJ2S4XWNH0); 11/141
+  450/4653 tasks, 45186 msgs, 4.5 min, 167 msg/s, ETA 42.1 min
+  committed 2025-06-04 1 channel(s) u850 in 17 s (7YEXVPP58EPADHZ9FRWG); 12/141
+  500/4653 tasks, 50235 msgs, 4.9 min, 169 msg/s, ETA 41.1 min
+  committed 2025-06-04 1 channel(s) v925 in 10 s (5EQAZK3V1ES3BEVWPDX0); 13/141
+  committed 2025-06-04 1 channel(s) u700 in 15 s (XP0NSX1MG12FD6909ZF0); 14/141
+  550/4653 tasks, 55233 msgs, 5.4 min, 170 msg/s, ETA 40.3 min
+  committed 2025-06-04 1 channel(s) v850 in 14 s (W3NV7253855YHVEF1DZ0); 15/141
+  committed 2025-06-04 1 channel(s) v700 in 15 s (EVY2KB94HBAR2754EES0); 16/141
+  600/4653 tasks, 60231 msgs, 5.8 min, 172 msg/s, ETA 39.5 min
+  committed 2025-06-04 1 channel(s) u500 in 12 s (ZA76K1GFE5PM0KAYMCPG); 17/141
+  650/4653 tasks, 65229 msgs, 6.3 min, 173 msg/s, ETA 38.8 min
+  committed 2025-06-04 1 channel(s) v500 in 15 s (JSTD4PWXS8ZA0HG6JCN0); 18/141
+  committed 2025-06-04 1 channel(s) u200 in 14 s (K8MHSY0QAYYRHX5GKM2G); 19/141
+  700/4653 tasks, 70278 msgs, 6.7 min, 174 msg/s, ETA 38.0 min
+  committed 2025-06-04 1 channel(s) v200 in 15 s (GAQD258MG9FK0M0PNDN0); 20/141
+  750/4653 tasks, 75327 msgs, 7.2 min, 175 msg/s, ETA 37.4 min
+  committed 2025-06-04 1 channel(s) q925 in 16 s (R9NDM0VGHCFRXWW4SKA0); 21/141
+  800/4653 tasks, 80325 msgs, 7.6 min, 175 msg/s, ETA 36.8 min
+  850/4653 tasks, 85374 msgs, 8.1 min, 176 msg/s, ETA 36.2 min
+  committed 2025-06-04 1 channel(s) q700 in 17 s (B5C100QDH97YBNH4WJXG); 22/141
+  committed 2025-06-04 2 channel(s) r850 q500 in 13 s (2K9DZKRBAY2JW3Q84990); 24/141
+  900/4653 tasks, 90372 msgs, 8.5 min, 176 msg/s, ETA 35.6 min
+  committed 2025-06-04 1 channel(s) q850 in 15 s (297SSCZ5N68D3NS9QF3G); 25/141
+  committed 2025-06-04 1 channel(s) r700 in 13 s (D3WKK5TFCAKMDWKRCDKG); 26/141
+  950/4653 tasks, 95421 msgs, 9.0 min, 177 msg/s, ETA 35.0 min
+  committed 2025-06-04 1 channel(s) t850 in 17 s (13S5HX0JGDG7P4M07TE0); 27/141
+  committed 2025-06-04 1 channel(s) t700 in 14 s (95TVWVHNAWQJ75XZ15CG); 28/141
+  1000/4653 tasks, 100470 msgs, 9.4 min, 178 msg/s, ETA 34.4 min
+  committed 2025-06-04 1 channel(s) t500 in 17 s (ES43EZ867HA91ZDEJ6X0); 29/141
+  1050/4653 tasks, 105468 msgs, 9.9 min, 178 msg/s, ETA 33.9 min
+  committed 2025-06-04 1 channel(s) t300 in 16 s (QGMF5KBH71SS40862ZQ0); 30/141
+  committed 2025-06-04 1 channel(s) t200 in 17 s (YEYJWMQEB0DP227RNZHG); 31/141
+  1100/4653 tasks, 110466 msgs, 10.3 min, 179 msg/s, ETA 33.3 min
+  committed 2025-06-04 1 channel(s) gh500 in 14 s (7CCQKG4FWVT3KX7E3VGG); 32/141
+  1150/4653 tasks, 115515 msgs, 10.8 min, 179 msg/s, ETA 32.8 min
+  1200/4653 tasks, 120513 msgs, 11.2 min, 179 msg/s, ETA 32.3 min
+  committed 2025-06-04 1 channel(s) vo500 in 20 s (MP1PVABWHPP7SF0MWYMG); 33/141
+  1250/4653 tasks, 125511 msgs, 11.7 min, 179 msg/s, ETA 31.8 min
+  1300/4653 tasks, 130560 msgs, 12.1 min, 179 msg/s, ETA 31.3 min
+  1350/4653 tasks, 135609 msgs, 12.6 min, 180 msg/s, ETA 30.8 min
+  committed 2025-06-04 1 channel(s) d700 in 19 s (G14KTC84DE19FZNVM0R0); 34/141
+  committed 2025-06-04 1 channel(s) vo850 in 18 s (NS2PS6BJSFDX71SYNXP0); 35/141
+  1400/4653 tasks, 140658 msgs, 13.0 min, 180 msg/s, ETA 30.3 min
+  committed 2025-06-04 2 channel(s) w700 d200 in 18 s (XBRGMAGS9FQKCJ5A3SWG); 37/141
+  1450/4653 tasks, 145656 msgs, 13.5 min, 180 msg/s, ETA 29.8 min
+  committed 2025-06-04 3 channel(s) d850 w850 w925 in 21 s (565QSXKWJWTBZY2552D0); 40/141
+  1500/4653 tasks, 150705 msgs, 13.9 min, 180 msg/s, ETA 29.3 min
+  committed 2025-06-04 4 channel(s) w500 vo700 cape d2m in 24 s (0VFJ1JPAZE5379NJ9V70); 44/141
+  1550/4653 tasks, 155652 msgs, 14.4 min, 180 msg/s, ETA 28.8 min
+  1600/4653 tasks, 160701 msgs, 14.8 min, 181 msg/s, ETA 28.2 min
+  committed 2025-06-04 1 channel(s) ssr in 23 s (9FHB623A58NMV1N1Z5Q0); 45/141
+  date 2025-06-04: all blocks written at 15.0 min
+  committed 2025-06-04 1 channel(s) ttr in 21 s (T4ZZ60D4YFNJE6FEE0V0); 46/141
+  1650/4653 tasks, 165750 msgs, 15.3 min, 181 msg/s, ETA 27.8 min
+  committed 2025-06-05 1 channel(s) tp in 18 s (YNVE7SPM0VY0VR95TES0); 47/141
+  1700/4653 tasks, 170799 msgs, 15.7 min, 181 msg/s, ETA 27.3 min
+  committed 2025-06-04 1 channel(s) tcw in 23 s (FGMQW88N6TT5SE1XKRR0); 48/141
+  1750/4653 tasks, 175746 msgs, 16.2 min, 181 msg/s, ETA 26.8 min
+  committed 2025-06-05 1 channel(s) tcwv in 23 s (4FW7HPSX5CNYCQRR2BE0); 49/141
+  1800/4653 tasks, 180795 msgs, 16.6 min, 181 msg/s, ETA 26.3 min
+  committed 2025-06-05 3 channel(s) msl sp ro in 24 s (6YNZXHM5NRTC1SBZY03G); 52/141
+  committed 2025-06-05 1 channel(s) t2m in 20 s (CVMQ26GKFKBDGJSZ3480); 53/141
+  1850/4653 tasks, 185844 msgs, 17.1 min, 181 msg/s, ETA 25.9 min
+  committed 2025-06-05 1 channel(s) skt in 20 s (T50B3XZDXF9YPXT3GMS0); 54/141
+  1900/4653 tasks, 190842 msgs, 17.5 min, 182 msg/s, ETA 25.4 min
+  committed 2025-06-05 2 channel(s) lsm u10 in 32 s (T3NBWESB8HEEE2JZ32T0); 56/141
+  1950/4653 tasks, 195840 msgs, 18.0 min, 182 msg/s, ETA 24.9 min
+  committed 2025-06-05 1 channel(s) v10 in 30 s (P6FV9QSANCSFXHNG6BGG); 57/141
+  2000/4653 tasks, 200838 msgs, 18.4 min, 182 msg/s, ETA 24.4 min
+  committed 2025-06-05 1 channel(s) u925 in 26 s (XSKWK2WWYNQN73W31X0G); 58/141
+  2050/4653 tasks, 205938 msgs, 18.9 min, 182 msg/s, ETA 24.0 min
+  2100/4653 tasks, 210936 msgs, 19.3 min, 182 msg/s, ETA 23.5 min
+  committed 2025-06-05 1 channel(s) v850 in 27 s (9PVAY4CTG75VFZJDQAGG); 59/141
+  2150/4653 tasks, 215934 msgs, 19.8 min, 182 msg/s, ETA 23.0 min
+  committed 2025-06-05 1 channel(s) u850 in 23 s (1K415R90P5V8GD621XF0); 60/141
+  2200/4653 tasks, 220983 msgs, 20.2 min, 182 msg/s, ETA 22.5 min
+  committed 2025-06-05 3 channel(s) v925 u700 v700 in 30 s (BFWSSWMPMZJ32Z4T2MX0); 63/141
+  committed 2025-06-05 2 channel(s) u500 v500 in 23 s (5PPZNSXY8JBNME9DP0NG); 65/141
+  2250/4653 tasks, 225981 msgs, 20.7 min, 182 msg/s, ETA 22.1 min
+  2300/4653 tasks, 231030 msgs, 21.1 min, 182 msg/s, ETA 21.6 min
+  committed 2025-06-05 2 channel(s) u200 v200 in 28 s (G79CYRBG1XHRY9PVKS6G); 67/141
+  committed 2025-06-05 1 channel(s) q925 in 23 s (JG7FGG4TA6Y8XYAJB770); 68/141
+  2350/4653 tasks, 236028 msgs, 21.6 min, 182 msg/s, ETA 21.1 min
+  committed 2025-06-05 1 channel(s) q850 in 24 s (A6N7JQVH5DDAV97HJJXG); 69/141
+  2400/4653 tasks, 241077 msgs, 22.0 min, 183 msg/s, ETA 20.7 min
+  committed 2025-06-05 1 channel(s) q500 in 23 s (M6Y7405EWWDEH5DRNJH0); 70/141
+  2450/4653 tasks, 246075 msgs, 22.5 min, 183 msg/s, ETA 20.2 min
+  committed 2025-06-05 3 channel(s) r850 q700 r700 in 32 s (GQAYEHKS06DE03TH5B0G); 73/141
+  2500/4653 tasks, 251124 msgs, 22.9 min, 183 msg/s, ETA 19.7 min
+  committed 2025-06-05 1 channel(s) t850 in 25 s (CJFPAGQ5PXW5YGYSCPPG); 74/141
+  2550/4653 tasks, 256122 msgs, 23.3 min, 183 msg/s, ETA 19.2 min
+  committed 2025-06-05 2 channel(s) t700 t500 in 26 s (W2ET93M95WAFG3EKH560); 76/141
+  2600/4653 tasks, 261171 msgs, 23.8 min, 183 msg/s, ETA 18.8 min
+  committed 2025-06-05 1 channel(s) t300 in 25 s (QZ5Q6P3X72B2EXV1ENQ0); 77/141
+  2650/4653 tasks, 266169 msgs, 24.2 min, 183 msg/s, ETA 18.3 min
+  committed 2025-06-05 2 channel(s) t200 gh500 in 31 s (S88ZG9NEG8ZA654VZ9E0); 79/141
+  2700/4653 tasks, 271218 msgs, 24.7 min, 183 msg/s, ETA 17.9 min
+  2750/4653 tasks, 276216 msgs, 25.2 min, 183 msg/s, ETA 17.4 min
+  2800/4653 tasks, 281265 msgs, 25.6 min, 183 msg/s, ETA 16.9 min
+  2850/4653 tasks, 286263 msgs, 26.1 min, 183 msg/s, ETA 16.5 min
+  committed 2025-06-05 1 channel(s) vo850 in 35 s (HPZP43QSGT8GTTQ6C2G0); 80/141
+  2900/4653 tasks, 291261 msgs, 26.5 min, 183 msg/s, ETA 16.0 min
+  committed 2025-06-05 1 channel(s) d700 in 33 s (HCCSFZEKRVXNKWQ8YBG0); 81/141
+  2950/4653 tasks, 296310 msgs, 26.9 min, 183 msg/s, ETA 15.6 min
+  committed 2025-06-05 2 channel(s) d200 w700 in 31 s (CEAS2GV8K1FG53XV06VG); 83/141
+  3000/4653 tasks, 301308 msgs, 27.4 min, 183 msg/s, ETA 15.1 min
+  3050/4653 tasks, 306357 msgs, 27.8 min, 184 msg/s, ETA 14.6 min
+  committed 2025-06-05 3 channel(s) w850 w925 cape in 33 s (F4F4FST0PCZM4SXYS2EG); 86/141
+  3100/4653 tasks, 311406 msgs, 28.2 min, 184 msg/s, ETA 14.1 min
+  date 2025-06-05: all blocks written at 28.4 min
+  committed 2025-06-05 4 channel(s) d850 w500 d2m vo500 in 39 s (YZ4DQ00XP9J61692QSW0); 90/141
+  3150/4653 tasks, 316404 msgs, 28.6 min, 184 msg/s, ETA 13.6 min
+  3200/4653 tasks, 321402 msgs, 29.0 min, 185 msg/s, ETA 13.2 min
+  committed 2025-06-05 4 channel(s) ttr vo700 tcw ssr in 38 s (TB7TCDERSZ8HTZNMCXEG); 94/141
+  3250/4653 tasks, 326502 msgs, 29.4 min, 185 msg/s, ETA 12.7 min
+  committed 2025-06-06 1 channel(s) tp in 28 s (GY474JPJBWREH88B05S0); 95/141
+  3300/4653 tasks, 331551 msgs, 29.8 min, 185 msg/s, ETA 12.2 min
+  committed 2025-06-06 2 channel(s) tcwv msl in 36 s (QW57QND0CTZAPET00BR0); 97/141
+  3350/4653 tasks, 336498 msgs, 30.2 min, 186 msg/s, ETA 11.8 min
+  3400/4653 tasks, 341547 msgs, 30.6 min, 186 msg/s, ETA 11.3 min
+  committed 2025-06-06 3 channel(s) sp ro t2m in 38 s (3B7E5T9EY504RKBXFJ1G); 100/141
+  3450/4653 tasks, 346545 msgs, 31.0 min, 186 msg/s, ETA 10.8 min
+  3500/4653 tasks, 351543 msgs, 31.4 min, 186 msg/s, ETA 10.4 min
+  committed 2025-06-06 1 channel(s) lsm in 32 s (FMZSKDZJPMJNZ2Z93T0G); 101/141
+  3550/4653 tasks, 356643 msgs, 31.9 min, 187 msg/s, ETA 9.9 min
+  committed 2025-06-06 4 channel(s) v10 skt u10 u925 in 38 s (02KZQH0Y0J7MR86D87T0); 105/141
+  3600/4653 tasks, 361641 msgs, 32.3 min, 187 msg/s, ETA 9.4 min
+  3650/4653 tasks, 366639 msgs, 32.7 min, 187 msg/s, ETA 9.0 min
+  committed 2025-06-06 2 channel(s) v925 u850 in 36 s (ZTTDZ56MD8PRHAX3QVHG); 107/141
+  3700/4653 tasks, 371637 msgs, 33.1 min, 187 msg/s, ETA 8.5 min
+  committed 2025-06-06 2 channel(s) u700 v850 in 36 s (P4K62NP7TQ4QD3SPSCYG); 109/141
+  3750/4653 tasks, 376686 msgs, 33.5 min, 187 msg/s, ETA 8.1 min
+  3800/4653 tasks, 381684 msgs, 33.9 min, 188 msg/s, ETA 7.6 min
+  committed 2025-06-06 2 channel(s) u500 v700 in 36 s (1B99R277944151704NHG); 111/141
+  3850/4653 tasks, 386733 msgs, 34.3 min, 188 msg/s, ETA 7.2 min
+  committed 2025-06-06 3 channel(s) v500 u200 v200 in 36 s (J79JRQWK84WPWWY3J0JG); 114/141
+  3900/4653 tasks, 391731 msgs, 34.7 min, 188 msg/s, ETA 6.7 min
+  3950/4653 tasks, 396780 msgs, 35.1 min, 188 msg/s, ETA 6.2 min
+  committed 2025-06-06 1 channel(s) q925 in 36 s (A7Y049GKS786DATAV2F0); 115/141
+  4000/4653 tasks, 401778 msgs, 35.5 min, 189 msg/s, ETA 5.8 min
+  committed 2025-06-06 3 channel(s) q700 q850 q500 in 36 s (AZ9HY6N5KG53XA77178G); 118/141
+  4050/4653 tasks, 406827 msgs, 35.9 min, 189 msg/s, ETA 5.3 min
+  4100/4653 tasks, 411876 msgs, 36.3 min, 189 msg/s, ETA 4.9 min
+  committed 2025-06-06 3 channel(s) r700 r850 t850 in 35 s (FQR72QM6CDRVBEXWJQSG); 121/141
+  4150/4653 tasks, 416874 msgs, 36.7 min, 189 msg/s, ETA 4.5 min
+  committed 2025-06-06 2 channel(s) t700 t500 in 33 s (7VNEE6CRC32MGHFG2F6G); 123/141
+  4200/4653 tasks, 421872 msgs, 37.1 min, 189 msg/s, ETA 4.0 min
+  committed 2025-06-06 3 channel(s) t300 t200 gh500 in 38 s (X1FR9MFGJ0H51XYE3TRG); 126/141
+  4250/4653 tasks, 426870 msgs, 37.5 min, 190 msg/s, ETA 3.6 min
+  4300/4653 tasks, 431970 msgs, 37.9 min, 190 msg/s, ETA 3.1 min
+  4350/4653 tasks, 436968 msgs, 38.4 min, 190 msg/s, ETA 2.7 min
+  4400/4653 tasks, 441966 msgs, 38.8 min, 190 msg/s, ETA 2.2 min
+  committed 2025-06-06 1 channel(s) vo500 in 37 s (08KGRSTZAZ51XN9Q9P6G); 127/141
+  4450/4653 tasks, 446964 msgs, 39.2 min, 190 msg/s, ETA 1.8 min
+  4500/4653 tasks, 452013 msgs, 39.6 min, 190 msg/s, ETA 1.3 min
+  committed 2025-06-06 2 channel(s) vo850 d200 in 40 s (HD4FVPH5AEDN1F3QVB7G); 129/141
+  4550/4653 tasks, 457062 msgs, 40.0 min, 191 msg/s, ETA 0.9 min
+  4600/4653 tasks, 462111 msgs, 40.4 min, 191 msg/s, ETA 0.5 min
+  committed 2025-06-06 3 channel(s) w925 vo700 d700 in 43 s (7QGTT0TA8AN48NWR4X1G); 132/141
+  4650/4653 tasks, 467109 msgs, 40.8 min, 191 msg/s, ETA 0.0 min
+  date 2025-06-06: all blocks written at 40.8 min
+  4653/4653 tasks, 467415 msgs, 40.8 min, 191 msg/s, ETA 0.0 min
+  committed 2025-06-06 4 channel(s) w700 w850 cape d2m in 39 s (2V1663WZ9SMWVNYAMYRG); 136/141
+  committed 2025-06-06 5 channel(s) w500 ttr tcw ssr d850 in 50 s (3KR2110XEST0KNE9NQSG); 141/141
+141 date-channel(s) committed this run in 86 commit(s) on staging (tip 3KR2110XEST0KNE9NQSG); 467415 msgs; work 40.8 min, total 41.9 min (186 msg/s); per date: {'2025-06-04': 47, '2025-06-05': 47, '2025-06-06': 47}; incomplete: none
+NOTE: main is NOT moved by this script; run check + publish after verification.
+[colab-day] cleanup
+[colab] No active sessions found on server.
+Current balance: 593.96 compute units
+Usage rate: 0.00/hr
+Active assignments: 0

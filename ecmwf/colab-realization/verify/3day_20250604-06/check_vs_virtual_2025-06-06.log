@@ -1,0 +1,106 @@
+snapshot 3KR2110XEST0KNE9NQSG on staging
+dims: {'time': 3, 'step': 65, 'number': 51, 'latitude': 721, 'longitude': 1440}
+time: ['2025-06-04T00:00:00.000000000' '2025-06-05T00:00:00.000000000'
+ '2025-06-06T00:00:00.000000000'] | steps h: 0 -> 240 | members: 51
+attribution: Based on data and products of the European Centre for Medium-Range Weather Forecasts (ECMW
+checking 2025-06-06 (time index 2 of 3)
+
+coverage (member 0, 40x40 window, steps 24 h and last): finite fraction
+  cape     ['1.00', '1.00']
+  d200     ['1.00', '1.00']
+  d2m      ['1.00', '1.00']
+  d700     ['1.00', '1.00']
+  d850     ['1.00', '1.00']
+  gh500    ['1.00', '1.00']
+  lsm      ['1.00', '1.00']
+  msl      ['1.00', '1.00']
+  q500     ['1.00', '1.00']
+  q700     ['1.00', '1.00']
+  q850     ['1.00', '1.00']
+  q925     ['1.00', '1.00']
+  r700     ['1.00', '1.00']
+  r850     ['1.00', '1.00']
+  ro       ['1.00', '1.00']
+  skt      ['1.00', '1.00']
+  sp       ['1.00', '1.00']
+  ssr      ['1.00', '1.00']
+  t200     ['1.00', '1.00']
+  t2m      ['1.00', '1.00']
+  t300     ['1.00', '1.00']
+  t500     ['1.00', '1.00']
+  t700     ['1.00', '1.00']
+  t850     ['1.00', '1.00']
+  tcw      ['1.00', '1.00']
+  tcwv     ['1.00', '1.00']
+  tp       ['1.00', '1.00']
+  ttr      ['1.00', '1.00']
+  u10      ['1.00', '1.00']
+  u200     ['1.00', '1.00']
+  u500     ['1.00', '1.00']
+  u700     ['1.00', '1.00']
+  u850     ['1.00', '1.00']
+  u925     ['1.00', '1.00']
+  v10      ['1.00', '1.00']
+  v200     ['1.00', '1.00']
+  v500     ['1.00', '1.00']
+  v700     ['1.00', '1.00']
+  v850     ['1.00', '1.00']
+  v925     ['1.00', '1.00']
+  vo500    ['1.00', '1.00']
+  vo700    ['1.00', '1.00']
+  vo850    ['1.00', '1.00']
+  w500     ['1.00', '1.00']
+  w700     ['1.00', '1.00']
+  w850     ['1.00', '1.00']
+  w925     ['1.00', '1.00']
+
+40 random windows vs the source virtual store:
+  t300    step 19 member 25 window (49,148)  equal  (finite 1.00)
+  v10     step 12 member 23 window (596,118)  equal  (finite 1.00)
+  u850    step 27 member  2 window (88,888)  equal  (finite 1.00)
+  tp      step  8 member 15 window (92,1128)  equal  (finite 1.00)
+  ttr     step  7 member 36 window (126,457)  equal  (finite 1.00)
+  vo500   step  7 member 36 window (599,812)  equal  (finite 1.00)
+  d700    step 28 member  2 window (570,272)  equal  (finite 1.00)
+  t200    step 53 member  9 window (553,241)  equal  (finite 1.00)
+  v500    step 39 member 35 window (185,211)  equal  (finite 1.00)
+  v700    step 24 member 23 window (99,1121)  equal  (finite 1.00)
+  w850    step  8 member 36 window (61,1267)  equal  (finite 1.00)
+  r850    step 63 member 43 window (544,875)  equal  (finite 1.00)
+  t300    step 59 member 37 window (464,740)  equal  (finite 1.00)
+  t2m     step 31 member 50 window (184,499)  equal  (finite 1.00)
+  gh500   step 38 member 33 window (506,703)  equal  (finite 1.00)
+  w925    step 57 member 18 window (74,241)  equal  (finite 1.00)
+  u850    step 53 member 10 window (350,311)  equal  (finite 1.00)
+  u700    step 53 member  2 window (79,1142)  equal  (finite 1.00)
+  v500    step 40 member 21 window (358,1217)  equal  (finite 1.00)
+  u700    step 58 member  4 window (95,552)  equal  (finite 1.00)
+  u500    step  8 member  3 window (317,1183)  equal  (finite 1.00)
+  w500    step 57 member 18 window (395,710)  equal  (finite 1.00)
+  d200    step 59 member 22 window (172,1251)  equal  (finite 1.00)
+  msl     step 63 member  3 window (223,588)  equal  (finite 1.00)
+  q500    step 31 member 25 window (400,1016)  equal  (finite 1.00)
+  gh500   step 21 member 28 window (411,1125)  equal  (finite 1.00)
+  ssr     step 17 member 27 window (563,570)  equal  (finite 1.00)
+  w850    step 53 member 22 window (389,472)  equal  (finite 1.00)
+  q700    step 10 member 11 window (154,475)  equal  (finite 1.00)
+  vo850   step 29 member  0 window (496,1206)  equal  (finite 1.00)
+  q925    step 33 member 18 window (4,298)  equal  (finite 1.00)
+  tp      step 47 member 39 window (579,652)  equal  (finite 1.00)
+  q500    step  6 member 29 window (572,803)  equal  (finite 1.00)
+  tcwv    step 51 member 25 window (106,986)  equal  (finite 1.00)
+  vo500   step 51 member  3 window (195,137)  equal  (finite 1.00)
+  r850    step 56 member 10 window (112,696)  equal  (finite 1.00)
+  v850    step  6 member  6 window (0,1160)  equal  (finite 1.00)
+  q700    step 12 member 23 window (26,144)  equal  (finite 1.00)
+  r850    step 48 member  9 window (258,711)  equal  (finite 1.00)
+  v850    step 46 member 30 window (125,236)  equal  (finite 1.00)
+
+ranges at step 0, member 0 (a 400x720 window):
+  t2m       254.78 ..     313.12
+  msl     98384.81 ..  103274.81
+  sp      52784.62 ..  104160.62
+  tcwv        0.82 ..      70.98
+
+result: 40/40 fields equal; PASS
+main not moved (use --publish after reviewing this output)

@@ -1,0 +1,32 @@
+channels 47; dates 977; messages 148 M; GRIB read 116.9 TB
+
+A. Global read and decode, 321x261 box stored (the EWC store), standard VMs  (5 VMs, 0.08 units/hr each)
+  written: 19.8 TB  (20 GB/date)
+  case          msg/s/VM  wall h    days  CPU-bound h  write-bound h  VM-hours  sessions  units    ~USD
+  pessimistic        12      687    28.6         687            92      3434       305     275      27
+  central            16      515    21.5         515            43      2576       229     206      21
+  optimistic         30      275    11.4         275            22      1374       122     110      11
+
+B. GLOBAL realized (721x1440 float32), standard VMs  (5 VMs, 0.08 units/hr each)
+  written: 245.1 TB  (251 GB/date)
+  case          msg/s/VM  wall h    days  CPU-bound h  write-bound h  VM-hours  sessions  units    ~USD
+  pessimistic         9     1135    47.3         916          1135      5674       504     454      45
+  central            12      687    28.6         687           538      3434       305     275      27
+  optimistic         22      366    15.3         366           272      1832       163     147      15
+
+A, central case: wall time against number of VMs (units are the same: only the wall time changes)
+  1 VM:  2576 h = 107.3 d,  229 sessions,  206 units
+  2 VM:  1288 h =  53.7 d,  229 sessions,  206 units
+  3 VM:   859 h =  35.8 d,  229 sessions,  206 units
+  4 VM:   644 h =  26.8 d,  229 sessions,  206 units
+  5 VM:   515 h =  21.5 d,  229 sessions,  206 units
+  10 VMs would need a second account or a higher limit (not allowed to rotate accounts)
+
+One daily date (151k messages), central case
+  1 VM: 158 min, 0.211 units (~$0.021)
+  5 VM: 32 min, 0.211 units (~$0.021)
+
+EWC for comparison (measured rate, same channel count): 48 readers = 168 msg/s on 0.25 deg seasons -> 245 h for these 977 dates; ~129 h at 96 readers (EWC projection)
+Balance 599.41 units; fraction used: A central 34%
+
+C. Virtual store only (refs, no realization): ~17 MB per 00z date -> 16.6 GB total; build 12-19 s per date -> 5.2 h serial, 0 compute units

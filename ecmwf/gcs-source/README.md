@@ -333,6 +333,21 @@ layouts never mix in one group.
    them.
 4. Repeat the check on a 49r1 13-level date, where `sol` first appears.
 
+## 7a. A step missing on GCS is taken from the AWS mirror
+
+ECMWF's GCS copy is occasionally incomplete. On 2025-02-12 00z it has 85 of 87 files: no `216h .grib2` (its `.index`
+is there) and no `312h .index`. The builder used to stop with `HTTP Error 404`. It now checks each step on GCS (HEAD
+of the `.index` and the `.grib2`) and, if either is missing, reads that step's `.index` from the byte-identical AWS
+mirror (`https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/`) and writes its references as
+`s3://ecmwf-forecasts/...`; it prints `<key>: incomplete on GCS; taking this step from the AWS mirror`. Every store
+already registers both containers, so readers that authorize both (`containers_credentials` for `gs://` and `s3://`)
+read such steps unchanged. The read-back fetches each sampled reference from where it points.
+
+Of the 678 dates of 2025-2026 checked, 2025-02-12 is the only one incomplete on GCS (steps 216, 312, 324 h fall back).
+The AWS mirror throttles (`SlowDown`): keep it for such gaps only, and expect a read-back sample on an AWS step to
+fail with `SlowDown` after many requests from one host; it reads correctly once the throttle eases. Used by
+[`../colab-realization/`](../colab-realization/) (2025-02-12 realized and checked, 40/40 fields equal).
+
 ## 8. Known limits
 
 - **0.1°: `--resolution 0p1`.** `ifs/0p1/` files are split `-pl`/`-sfc`, each

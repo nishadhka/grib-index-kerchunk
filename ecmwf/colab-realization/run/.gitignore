@@ -1,0 +1,19 @@
+# run-time state, logs and caches: never commit (they hold host paths and run output)
+state/
+state_*/
+__pycache__/
+*.log
+realize_log*.jsonl
+realize_log*.summary.json
+# keep the guide for the small always-on host out of the repo until it has run once
+RUN_FROM_A_SMALL_HOST.md
+# run outputs; the evidence copies that belong in the repo live in ../verify/
+realize_frisky_log.jsonl*
+realize_frisky_probe.jsonl*
+tuning_results.jsonl
+tuning_profile.txt
+multiday_*/
+multiday*.out
+reconnect*.out
+check_*.out
+run_seasons*.out

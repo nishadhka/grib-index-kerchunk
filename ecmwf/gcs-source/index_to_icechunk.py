@@ -51,6 +51,7 @@ import json
 import random
 import sys
 import time as _time
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -68,6 +69,7 @@ from gribberish.zarr.codec import GribberishCodec  # noqa: E402
 S3_PREFIX = "s3://ecmwf-forecasts/"
 GCS_PREFIX = "gs://ecmwf-open-data/"
 GCS_HTTP = "https://storage.googleapis.com/ecmwf-open-data/"
+AWS_HTTP = "https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/"   # the byte-identical AWS mirror (S3_PREFIX)
 GCS_FIRST_DATE = "20230712"
 STREAM_PATH = {"0p4": "0p4-beta", "49r1": "ifs/0p25", "50r1": "ifs/0p25",
                "0p1": "ifs/0p1"}
@@ -78,6 +80,29 @@ OPER_CONTROL_ERAS = ("50r1", "0p1")   # control in oper/fc, not enfo number=0
 SOIL_DIM = "soilLayer"
 SOIL_LAYERS = [1, 2, 3, 4]      # .index `levelist` of levtype sol, top to bottom
 COORDS = B.COORD_NAMES | {SOIL_DIM}
+
+
+def exists(url, tries=4):
+    """HEAD: does the object exist? (404 -> False; other errors retried, then raised)"""
+    for i in range(tries):
+        try:
+            urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=60).close()
+            return True
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return False
+            err = e
+        except Exception as e:
+            err = e
+        _time.sleep(2 ** i)
+    raise err
+
+
+def http_of(url):
+    """https URL of a gs:// or s3:// GRIB reference."""
+    if url.startswith(S3_PREFIX):
+        return AWS_HTTP + url[len(S3_PREFIX):]
+    return GCS_HTTP + url[len(GCS_PREFIX):]
 
 
 def get(url, rng=None, tries=6):
@@ -114,14 +139,20 @@ def index_refs(era, date, run, control_stream, threads=8, soil_layers=False):
             for part in SPLIT_ERAS.get(era, (None,))]
 
     def fetch(job):
+        # GCS first. ECMWF's GCS copy is occasionally incomplete (20250212 00z: no 216h .grib2, no 312h .index;
+        # found 2026-11-09), while the AWS mirror has every file, byte-identical: then take that step from AWS
+        # and reference s3://ecmwf-forecasts (the store registers both containers; readers authorize both).
         h, stream, part = job
         key = grib_key(era, date, run, h, stream, part)
-        return h, stream, key, get(GCS_HTTP + key + ".index").decode()
+        if exists(GCS_HTTP + key + ".index") and exists(GCS_HTTP + key + ".grib2"):
+            return h, stream, key, get(GCS_HTTP + key + ".index").decode(), GCS_PREFIX
+        print(f"  {key}: incomplete on GCS; taking this step from the AWS mirror")
+        return h, stream, key, get(AWS_HTTP + key + ".index").decode(), S3_PREFIX
 
     rows = []
     with ThreadPoolExecutor(threads) as ex:
-        for h, stream, key, text in ex.map(fetch, jobs):
-            url = GCS_PREFIX + key + ".grib2"
+        for h, stream, key, text, prefix in ex.map(fetch, jobs):
+            url = prefix + key + ".grib2"
             for line in text.splitlines():
                 if not line.strip():
                     continue
@@ -323,7 +354,7 @@ def verify(storage, era_name, run, date, refs, n, seed):
         tag = f"{r['var']}{lev} m{int(r.number)} s{r.step_h}"
         try:
             got = np.asarray(a[idx])
-            raw = get(GCS_HTTP + r.url[len(GCS_PREFIX):], (int(r.offset), int(r.length)))
+            raw = get(http_of(r.url), (int(r.offset), int(r.length)))
             want = np.asarray(gribberish.parse_grib_message(raw, 0).data(),
                               dtype="float32").reshape(got.shape)
             same = np.array_equal(got, want, equal_nan=True)
